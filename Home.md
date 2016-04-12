@@ -1,4 +1,5 @@
-# Welcome to the NPLCodeExtension wiki!
+# NPLCodeExtension
+This is the NPL/Lua extension for visual studio code for creating and debugging NPL applications.
 
 ## Goals
 * Easy setup development environment on windows/mac
